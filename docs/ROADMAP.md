@@ -133,7 +133,7 @@ An LLM is optional for drafting natural supplier messages or extracting proposed
 
 ## 8. Delivery roadmap
 
-### Stage A: stabilize the preliminary handover
+### Stage A: confirm the preliminary MVP
 
 - Complete one clean `docker compose up --build` run on a healthy Docker host.
 - Repeat the sample upload through the containerized frontend proxy.

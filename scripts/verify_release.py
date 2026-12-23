@@ -18,7 +18,7 @@ CONVENTIONAL_COMMIT = re.compile(
 )
 REQUIRED_FILES = (
     "README.md",
-    "LUMBUNG-PLAN.md",
+    "docs/ROADMAP.md",
     "MODEL_CARD.md",
     "CONTRIBUTING.md",
     "docs/openapi.json",

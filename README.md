@@ -2,16 +2,7 @@
 
 Lumbung is a local-first AI replenishment copilot for growing independent retailers. It turns sales history, current stock, purchase constraints, and a store budget into a reviewable **Beli Sekarang** or **Tunda** plan for every SKU.
 
-This repository contains the preliminary MVP: one CSV upload, one synchronous AI recommendation, and a browser-only approval simulation. The owner can edit quantity, demo supplier, price, and requested arrival date before approving a draft purchase order. Lumbung does not contact a supplier or purchase anything. The broader product direction is documented in [LUMBUNG-PLAN.md](LUMBUNG-PLAN.md).
-
-## Handover status
-
-- The backend, frontend, sample upload, approval workflow, and supplier-message simulation have passed a local non-Docker browser run on desktop and mobile layouts.
-- Backend tests, Python lint, frontend lint, frontend production build, and the release verifier pass.
-- The Docker definitions are complete and `docker compose config` is valid.
-- A final clean Docker runtime test is still pending. The last retry was interrupted by a Docker Desktop host storage error (`read-only file system`), not an application test failure.
-
-A teammate should be able to run the project on another machine with a healthy Docker installation. Treat that first clean Compose run as the final portability check.
+This repository contains the preliminary MVP: one CSV upload, one synchronous AI recommendation, and a browser-only approval simulation. The owner can edit quantity, demo supplier, price, and requested arrival date before approving a draft purchase order. Lumbung does not contact a supplier or purchase anything. The broader product direction is documented in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Quick start with Docker
 
@@ -183,7 +174,7 @@ docs/openapi.json      Versioned static API contract
 frontend/              React interface and Nginx runtime
 scripts/               Data generation, training, API export, release checks
 docker-compose.yml     Local two-service runtime
-LUMBUNG-PLAN.md        Consolidated product and technical roadmap
+docs/ROADMAP.md        Product and technical roadmap
 MODEL_CARD.md          Model evidence, safeguards, and limitations
 CONTRIBUTING.md        Collaboration and repository rules
 ```
@@ -200,3 +191,7 @@ Future POS or supplier connectors will require secrets. Put those values in a lo
 ## Responsible use
 
 Lumbung never sends a purchase automatically in this MVP. Budget is a hard constraint, recommendations are reproducible, and explanations come from numeric inventory and model outputs. A real pilot requires store consent, inventory-accuracy checks, authorized local data, retraining, calibration, and measured operational baselines.
+
+## License
+
+All rights reserved. The source is published for viewing only. See [LICENSE](LICENSE).
